@@ -1,0 +1,41 @@
+# Sitemap URL Extractor Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Sitemap URL Extractor Apify Actor. Reads XML sitemaps and sitemap indexes and returns one JSON row per URL with url, lastmod, changefreq, priority, source_sitemap and starter fields for host, path, path depth, URL length, lastmod year and run summary counts.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/sitemap-url-extractor
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~sitemap-url-extractor/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: Free $0.001 per result ($1.00 per 1,000 results); Bronze $0.0009; Silver $0.00085; Gold $0.0008 ($0.80 per 1,000); Actor Start $0.00005 on Free
+- Limits: sitemapUrls up to 20 in the starter; includeNested boolean default true; maxUrls 1 to 100000 (Actor default 1000, prefill 100, starter default 10)
+- Source: reads the XML sitemap URLs you pass; follows sitemapindex files when includeNested is true; does not read robots.txt, unpack .gz or crawl pages
+- Output: url, lastmod, changefreq, priority, source_sitemap; optional sitemap fields are null when the site does not publish them
+- Derived fields: host, path, path_depth, url_length, has_lastmod, lastmod_year, records_returned, unique_urls, unique_hosts, unique_source_sitemaps, with_lastmod, latest_lastmod
+- Last verified: 2026-12-16 against live actor LjvKMYRXTf48rNrkx
+
+## Files
+
+- python/fetch_sitemap_urls.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_sitemap_urls.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: three real rows from public run p94IQFD88hAvzzuL9 on 2026-12-16
+- skills/sitemap-url-extractor-starter/SKILL.md: Agent Skill for coding assistants
+- schema/: input, dataset, output and actor snapshot JSON
+- tests/test_starter.py: unit tests
+
+## Example input
+
+{"sitemapUrls":["https://apify.com/sitemap.xml"],"includeNested":true,"maxUrls":3}
+
+## Output fields
+
+url, lastmod, changefreq, priority, source_sitemap. The starter adds host, path, path_depth, url_length, has_lastmod, lastmod_year, records_returned, unique_urls, unique_hosts, unique_source_sitemaps, with_lastmod and latest_lastmod.
+
+## Example command
+
+python3 python/fetch_sitemap_urls.py --sitemap-url https://apify.com/sitemap.xml --max-urls 10 --csv urls.csv
+
+## Attribution
+
+Product: https://apify.com/benthepythondev/sitemap-url-extractor. Independent MIT-licensed starter, not an official Apify product.

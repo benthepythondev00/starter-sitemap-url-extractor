@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Primary fields for Sitemap URL Extractor - XML Sitemap Scraper.",
+      "transformation": {
+        "fields": [
+          "url",
+          "lastmod",
+          "changefreq",
+          "priority",
+          "source_sitemap"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Url",
+            "format": "link"
+          },
+          "lastmod": {
+            "label": "Lastmod",
+            "format": "text"
+          },
+          "changefreq": {
+            "label": "Changefreq",
+            "format": "text"
+          },
+          "priority": {
+            "label": "Priority",
+            "format": "text"
+          },
+          "source_sitemap": {
+            "label": "Source Sitemap",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

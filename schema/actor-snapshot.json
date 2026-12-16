@@ -1,0 +1,36 @@
+{
+  "actor": {
+    "id": "LjvKMYRXTf48rNrkx",
+    "fullName": "benthepythondev/sitemap-url-extractor",
+    "title": "Sitemap URL Extractor - XML Sitemap Scraper",
+    "url": "https://apify.com/benthepythondev/sitemap-url-extractor"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.001,
+      "BRONZE": 0.0009,
+      "SILVER": 0.00085,
+      "GOLD": 0.0008
+    }
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 3600,
+    "memoryMbytes": 4096
+  },
+  "sampleRun": {
+    "runId": "p94IQFD88hAvzzuL9",
+    "datasetId": "c9m3bYmSNcEefNZpP",
+    "startedAt": "2026-12-16T13:31:54.759Z",
+    "status": "SUCCEEDED",
+    "buildNumber": "1.0.3",
+    "rows": 3
+  },
+  "verifiedAt": "2026-12-16"
+}

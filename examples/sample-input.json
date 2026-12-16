@@ -1,0 +1,7 @@
+{
+  "sitemapUrls": [
+    "https://apify.com/sitemap.xml"
+  ],
+  "includeNested": true,
+  "maxUrls": 3
+}
